@@ -65,7 +65,7 @@ void recvWithEndMarker() {
 }
 ```
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+The results obtained for step 1 of this lab are shown in the table below.
 
 **Resistor Values Table**
 ||Color 1|Color 2|Color 3|Tolerance Color|Expected Resistance Value (&Omega;)|Maximum Value(&Omega;)|Minimum Value(&Omega;)|Measured Value (&Omega;)|
@@ -74,8 +74,8 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |Resistor 2|Brown|Green|Brown|Gold|150|157.5|142.5|147.6|
 |Resistor 3|Brown|Green|Green|Gold|1500k|1575k|1425k|1492k|
 |Resistor 4|Orange|Orange|Red|Gold|3300|3465|3135|3310|
-   
-2. The results obtained for step 1.2 of this lab are shown in the table below.
+ 
+2. The results obtained for step 2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
 ||Expected Value (&mu;F)|Measured Value (&mu;F)|
@@ -83,14 +83,18 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |Capacitor 1|1.00|1.17|
 |Capacitor 2|0.001|0.0014|
 |Capacitor 3||0.00034|
-|Capacitor 4|100|97.7|
+|Capacitor 4|100|97.7| 
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+For step 1 of this lab, We were able to measure all four of the resistors. We found out that all of the resistors were within tolerance, as shown in the 'Resistor Values' Table. ANSWER REST OF THIS QUESTION.
+
+Following this portion of the lab, we were able to measure all four capacitors. We found that the digital multimeter did agree with the expected values, and all measured values were close enough within reason to the expected values. For the electrolytic capacitor we also found that polarity does affect the measurement. Electrolytic capacitors have a little cloth-like piece surrounded by an electrolyte in the middle, meaning they have polarized components. You have to have the correct polarity for it to function correctly. You want most of the charge to be in the outer foil rather than the inner one. If you inverse the polarity, it might work temporarily, but it will degrade much faster over time. Inversing the polarity could also make the capacitance appear lower than expected.
+
+One main decision we made that had an initial impact on the results was how we were measuring the capacitors. we had our capacitors lined up on the breadboard for convenience when measuring, without realizing that doing so impacts how the capacitor will measure. Breadboards have metal strips underneath to connect the rows and columns, so when we had them on the board together, we unknowingly placed them in parallel. This made our initial measurements unreliable. For example, our first measurement for capacitor 2 was measuring as 1.10 &mu;F , but when we measured it again when it was the only element attached to the breadboard, it measured to be 1.4 nF. 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
