@@ -4,7 +4,7 @@
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn how to use certain instruments in our labs, as well as practices and methods that are the most accurate/reliable for our goals. We measured resistance and capacitance using a digital multimeter (DMM), voltage from all outputs of the D.C. Power Supply using the DMM, and frequency and amplitude using multiple functions on the oscilloscope, as well as the DMM. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. We found that all of our resistors and capacitors were in tolerance, all outputs of the Power Supply agreed with each other, and that the DMM is the most reliable measurement tool for peak amplitude and frequency.
 
 # Materials
 4 different resistors (any value), 4 different capacitors (any value, at least one electrolytic)
@@ -39,31 +39,6 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
-If your lab requires code then this sections should be the one that describes the code. Like this:
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-    
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
-
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
 # Test Results
 The results obtained for step 1 of this lab are shown in the table below.
 
@@ -98,21 +73,22 @@ The results obtained for step 1 of this lab are shown in the table below.
 
 |Measurement Method|Amplitude (V)|Frequency (kHz)|
 |----------|----------|----------|
-|"Counting squares" on the oscilloscope screen|6|200|
+|"Counting squares" on the oscilloscope screen|6|2000|
 |Using the moveable cursors on the oscilloscope|6.16|1886.79|
 |Using the measurement features of the oscilloscope|6.24|1.972|
 |Fluke DMM|4.152|1.916|
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
-
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
 For step 1 of this lab, We were able to measure all four of the resistors. We found out that all of the resistors were within tolerance, as shown in the 'Resistor Values' Table. ANSWER REST OF THIS QUESTION.
 
 Following this portion of the lab, we were able to measure all four capacitors. We found that the digital multimeter did agree with the expected values, and all measured values were close enough within reason to the expected values. For the electrolytic capacitor we also found that polarity does affect the measurement. Electrolytic capacitors have a little cloth-like piece surrounded by an electrolyte in the middle, meaning they have polarized components. You have to have the correct polarity for it to function correctly. You want most of the charge to be in the outer foil rather than the inner one. If you inverse the polarity, it might work temporarily, but it will degrade much faster over time. Inversing the polarity could also make the capacitance appear lower than expected.
 
-One main decision we made that had an initial impact on the results was how we were measuring the capacitors. we had our capacitors lined up on the breadboard for convenience when measuring, without realizing that doing so impacts how the capacitor will measure. Breadboards have metal strips underneath to connect the rows and columns, so when we had them on the board together, we unknowingly placed them in parallel. This made our initial measurements unreliable. For example, our first measurement for capacitor 2 was measuring as 1.10 &mu;F, but when we measured it again when it was the only element attached to the breadboard, it measured to be 1.4 nF. Another example is with capacitor 3, which initially incorrectly measured at 99 &u;F. It was later measured to actually be 0.34 nF.
+For the third part of this lab, we were able to measure the voltages at all outputs at 1.5 V, 7.0 V, and 12.0 V. While there were small differences, all measurements tended to align with the voltage value set on the D.C. Power Supply.
+
+For the fourth and last part of this lab, we were able to measure the amplitude and frequency of the function generator connected to the 10K&Omega;  four different ways. We found that all of the instruments agreed on the frequency, however there was a difference in the amplitude measurement from the Fluke Digital Multimeter. We learned this is because the multimeter measure RMS (root mean square), which means it takes 1/sqrt(2) times the peak amplitude to get the amplitude it shows. Therefore, we trust the multimeter more to find the peak amplitude over the methods with the oscillator.
+
+One main decision we made that had an initial impact on the results was how we were measuring the capacitors. we had our capacitors lined up on the breadboard for convenience when measuring, without realizing that doing so impacts how the capacitor will measure. Breadboards have metal strips underneath to connect the rows and columns, so when we had them on the board together, we unknowingly placed them in parallel. This made our initial measurements unreliable. For example, our first measurement for capacitor 2 was measuring as 1.10 &mu;F, but when we measured it again when it was the only element attached to the breadboard, it measured to be 1.4 nF. Another example is with capacitor 3, which initially incorrectly measured at 99 &u;F. It was later measured to actually be 0.34 nF. 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
