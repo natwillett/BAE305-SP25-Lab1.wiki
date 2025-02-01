@@ -68,12 +68,12 @@ void recvWithEndMarker() {
 The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
-|Color 1|Color 2|Color 3|Tolerance Color|Expected Resistance Value (&Omega;)|Maximum Value(&Omega;)|Minimum Value(&Omega;)|Measured Value (&Omega;)|
-|----------|----------|----------|----------|----------|----------|----------|----------|
-|Brown|Black|Black|Gold|10|10.5|9.5|10.2|
-|Brown|Green|Brown|Gold|150|157.5|142.5|147.6|
-|Brown|Green|Green|Gold|1500k|1575k|1425k|1492k|
-|Orange|Orange|Red|Gold|3300|3465|3135|3310|
+||Color 1|Color 2|Color 3|Tolerance Color|Expected Resistance Value (&Omega;)|Maximum Value(&Omega;)|Minimum Value(&Omega;)|Measured Value (&Omega;)|
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+|Resistor 1|Brown|Black|Black|Gold|10|10.5|9.5|10.2|
+|Resistor 2|Brown|Green|Brown|Gold|150|157.5|142.5|147.6|
+|Resistor 3|Brown|Green|Green|Gold|1500k|1575k|1425k|1492k|
+|Resistor 4|Orange|Orange|Red|Gold|3300|3465|3135|3310|
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
