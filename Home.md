@@ -78,10 +78,12 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
+||Expected Value (&mu;F)|Measured Value (&mu;F)|
 |----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+|Capacitor 1|1.00|1.17|
+|Capacitor 2|0.001|0.0014|
+|Capacitor 3||0.00034|
+|Capacitor 4|100|97.7|
 
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
