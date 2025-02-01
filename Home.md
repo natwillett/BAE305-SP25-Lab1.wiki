@@ -85,6 +85,24 @@ The results obtained for step 1 of this lab are shown in the table below.
 |Capacitor 3||0.00034|
 |Capacitor 4|100|97.7| 
 
+3. The results obtained for step 3 of this lab are shown in the table below.
+
+**Voltage Value Table**
+|Output Voltage|Measured Output Voltage|Measured 12 V Voltage|Measured 3.3/5 V Voltage|
+|----------|----------|----------|----------|
+|1.5|1.5|12.01|5.235|
+|7.0|7.01|12.01|5.235|
+|12.0|12.00|12.01|5.236|
+
+4. The results for step 4 of this lab are shown in the table below.
+
+|Measurement Method|Amplitude (V)|Frequency (kHz)|
+|----------|----------|----------|
+|"Counting squares" on the oscilloscope screen|6|200|
+|Using the moveable cursors on the oscilloscope|6.16|1886.79|
+|Using the measurement features of the oscilloscope|6.24|1.972|
+|Fluke DMM|4.152|1.916|
+
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
@@ -94,7 +112,7 @@ For step 1 of this lab, We were able to measure all four of the resistors. We fo
 
 Following this portion of the lab, we were able to measure all four capacitors. We found that the digital multimeter did agree with the expected values, and all measured values were close enough within reason to the expected values. For the electrolytic capacitor we also found that polarity does affect the measurement. Electrolytic capacitors have a little cloth-like piece surrounded by an electrolyte in the middle, meaning they have polarized components. You have to have the correct polarity for it to function correctly. You want most of the charge to be in the outer foil rather than the inner one. If you inverse the polarity, it might work temporarily, but it will degrade much faster over time. Inversing the polarity could also make the capacitance appear lower than expected.
 
-One main decision we made that had an initial impact on the results was how we were measuring the capacitors. we had our capacitors lined up on the breadboard for convenience when measuring, without realizing that doing so impacts how the capacitor will measure. Breadboards have metal strips underneath to connect the rows and columns, so when we had them on the board together, we unknowingly placed them in parallel. This made our initial measurements unreliable. For example, our first measurement for capacitor 2 was measuring as 1.10 &mu;F , but when we measured it again when it was the only element attached to the breadboard, it measured to be 1.4 nF. 
+One main decision we made that had an initial impact on the results was how we were measuring the capacitors. we had our capacitors lined up on the breadboard for convenience when measuring, without realizing that doing so impacts how the capacitor will measure. Breadboards have metal strips underneath to connect the rows and columns, so when we had them on the board together, we unknowingly placed them in parallel. This made our initial measurements unreliable. For example, our first measurement for capacitor 2 was measuring as 1.10 &mu;F, but when we measured it again when it was the only element attached to the breadboard, it measured to be 1.4 nF. Another example is with capacitor 3, which initially incorrectly measured at 99 &u;F. It was later measured to actually be 0.34 nF.
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
