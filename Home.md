@@ -18,15 +18,21 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG)
-
-Or perhaps a nicer smaller, centered image like this (using html):
+<p align="center">
+  <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG width=50%>
+</p>
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6607.JPG width=50%>
 </p>
 
+<p align="center">
+  <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
+</p>
 
+<p align="center">
+  <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
+</p>
 
 # Test Equipment
 1. Fluke 87 V DMM
