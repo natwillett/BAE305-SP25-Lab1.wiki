@@ -56,7 +56,7 @@ The results obtained for step 1 of this lab are shown in the table below.
 |Resistor 3|Brown|Green|Green|Gold|1500k|1575k|1425k|1492k|
 |Resistor 4|Orange|Orange|Red|Gold|3300|3465|3135|3310|
  
-2. The results obtained for step 2 of this lab are shown in the table below.
+The results obtained for step 2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
 ||Expected Value (&mu;F)|Measured Value (&mu;F)|
@@ -66,7 +66,7 @@ The results obtained for step 1 of this lab are shown in the table below.
 |Capacitor 3||0.00034|
 |Capacitor 4|100|97.7| 
 
-3. The results obtained for step 3 of this lab are shown in the table below.
+The results obtained for step 3 of this lab are shown in the table below.
 
 **Voltage Value Table**
 |Output Voltage|Measured Output Voltage|Measured 12 V Voltage|Measured 3.3/5 V Voltage|
@@ -75,8 +75,9 @@ The results obtained for step 1 of this lab are shown in the table below.
 |7.0|7.01|12.01|5.235|
 |12.0|12.00|12.01|5.236|
 
-4. The results for step 4 of this lab are shown in the table below.
+The results for step 4 of this lab are shown in the table below.
 
+**Amplitude and Frequency Values Table**
 |Measurement Method|Amplitude (V)|Frequency (kHz)|
 |----------|----------|----------|
 |"Counting squares" on the oscilloscope screen|6|2000|
