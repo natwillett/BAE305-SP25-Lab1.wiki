@@ -3,7 +3,6 @@
 * By: Abbie Davidson and Natalie Willett
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn how to use certain instruments in our labs, as well as practices and methods that are the most accurate/reliable for our goals. We measured resistance and capacitance using a digital multimeter (DMM), voltage from all outputs of the D.C. Power Supply using the DMM, and frequency and amplitude using multiple functions on the oscilloscope, as well as the DMM. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. We found that all of our resistors and capacitors were in tolerance, all outputs of the Power Supply agreed with each other, and that the DMM is the most reliable measurement tool for peak amplitude and frequency.
 
 # Materials
@@ -19,7 +18,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
+![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436![](https://attachments.office.net/owa/natwillett%40uky.edu/service.svc/s/GetAttachmentThumbnail?id=AAMkADk1NmRjZDFhLTQ5OTAtNDU3Ni1hMzUwLTdlOTU4ZTZmZDI1NQBGAAAAAABZlFwdMlViQ4L8Gy1DUIekBwDwGPt3b5N3TbNTU38w56jhAAAAAAEMAADwGPt3b5N3TbNTU38w56jhAAMnq6XDAAABEgAQAHBGIv%2BlCHtJmLjpfs%2BOQLU%3D&thumbnailType=2&token=eyJhbGciOiJSUzI1NiIsImtpZCI6IkEzMDVCMkU1Q0ZERjFGQTFBODgyNTU2MzM3NDhCQkNBRTAxNUU5OTIiLCJ0eXAiOiJKV1QiLCJ4NXQiOiJvd1d5NWNfZkg2R29nbFZqTjBpN3l1QVY2WkkifQ.eyJvcmlnaW4iOiJodHRwczovL291dGxvb2sub2ZmaWNlMzY1LmNvbSIsInVjIjoiOTM5MTZjMDJlNGM0NDIyMjhhNzdhY2Y0OWYxMDhlMjAiLCJzaWduaW5fc3RhdGUiOiJrbXNpIiwidmVyIjoiRXhjaGFuZ2UuQ2FsbGJhY2suVjEiLCJhcHBjdHhzZW5kZXIiOiJPd2FEb3dubG9hZEAyYjMwNTMwYi02OWI2LTQ0NTctYjgxOC00ODFjYjUzZDQyYWUiLCJpc3NyaW5nIjoiV1ciLCJhcHBjdHgiOiJ7XCJtc2V4Y2hwcm90XCI6XCJvd2FcIixcInB1aWRcIjpcIjExNTM4MDExMjA1NDU3NDM5MDRcIixcInNjb3BlXCI6XCJPd2FEb3dubG9hZFwiLFwib2lkXCI6XCJjYzA2NmMyMy1mMjcyLTQyNzctYWI1Ni03MmUwYWYyMGIyYmVcIixcInByaW1hcnlzaWRcIjpcIlMtMS01LTIxLTM1OTA4NDM4MTgtMzAwNDk2MDE2My00MjMzMzY2MzA5LTMyMzM0MjIwXCJ9IiwibmJmIjoxNzM4MzgzNzk3LCJleHAiOjE3MzgzODQwOTcsImlzcyI6IjAwMDAwMDAyLTAwMDAtMGZmMS1jZTAwLTAwMDAwMDAwMDAwMEAyYjMwNTMwYi02OWI2LTQ0NTctYjgxOC00ODFjYjUzZDQyYWUiLCJhdWQiOiIwMDAwMDAwMi0wMDAwLTBmZjEtY2UwMC0wMDAwMDAwMDAwMDAvYXR0YWNobWVudHMub2ZmaWNlLm5ldEAyYjMwNTMwYi02OWI2LTQ0NTctYjgxOC00ODFjYjUzZDQyYWUiLCJoYXBwIjoib3dhIn0.DMkKTNpX19FQJ8Uk0OU7OyOQMsC49cX9V6Q99g-8yaI6D08dyX_HcX5qgACSw43kHQNfTJ6k6yCgo4F77R9J8O9wm4P3IjkA30qWKYFMlhkX3hCN7pwJ2zfR52MgPpmElntJxeWoKzh2B6CjkZ14DD5Cx2xu3Ye0I175GJvD5GkvPeKfrYt0lGiv2PZt0Swim-oTT1ctPUlHQSsWUiU-9UMpk1Z0ifbAQf52Q7MegSkpxsW000-HdNWQ2Qz6MREn-zgKV0zjvLZpoSyefXKya3loBTvWwEhhDCvHHG6rxNxCHsClNXDdVAvLC_BRjkav3piuZ2dR0ByED4IiByQ2aw&X-OWA-CANARY=wTQ4TT47y48AAAAAAAAAANA5LTV4Qt0Y4lje0NJn29MEWVK2K8HPVVDSt5TYZbBpsS0UW17bXQw.&owa=outlook.office365.com&scriptVer=20250116064.16&clientId=2AA8871639174BE4BF94FE4B165BF382&animation=true).jpg)
 
 Or perhaps a nicer smaller, centered image like this (using html):
 
