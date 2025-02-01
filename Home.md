@@ -31,7 +31,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 </p>
 
 <p align="center">
-  <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
+  <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6609.JPG width=50%>
 </p>
 
 # Test Equipment
