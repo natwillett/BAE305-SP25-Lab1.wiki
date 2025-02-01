@@ -81,8 +81,8 @@ The results obtained for step 1 of this lab are shown in the table below.
 |----------|----------|----------|
 |"Counting squares" on the oscilloscope screen|6|2000|
 |Using the moveable cursors on the oscilloscope|6.16|1886.79|
-|Using the measurement features of the oscilloscope|6.24|1.972|
-|Fluke DMM|4.152|1.916|
+|Using the measurement features of the oscilloscope|6.24|1972|
+|Fluke DMM|4.152|1916|
 
 # Discussion
 
