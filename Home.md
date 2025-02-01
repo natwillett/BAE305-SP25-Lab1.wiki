@@ -18,7 +18,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436![](https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG)
+![A test image](https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG)
 
 Or perhaps a nicer smaller, centered image like this (using html):
 
