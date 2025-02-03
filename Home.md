@@ -6,7 +6,7 @@
 The goal of this lab is to learn how to use instruments in our lab, as well as practices and methods that are the most accurate/reliable for our goals throughout the semester. We measured resistance and capacitance using a digital multimeter (DMM), voltage from all outputs of the D.C. Power Supply using the DMM, and frequency and amplitude using multiple functions on the oscilloscope, as well as the DMM. Finally, we created a repository in GitHub to store the lab reports. This report is stored in this repository as a wiki. We found that all of our resistors and capacitors were in tolerance, all outputs of the Power Supply agreed with each other, and that the DMM is the most reliable measurement tool for peak amplitude and frequency.
 
 # Materials
-4 different resistors (any value), 4 different capacitors (any value, at least one electrolytic)
+4 different resistors (any value), 4 different capacitors (three ceramic and one electrolytic)
 
 # Assembly Procedures
 The first objective of our lab was to measure the resistance of four resistors to confirm if they were within their tolerance values. We were given four resistors of different values and a digital multimeter (Fluke DMM). In a Google Docs table, we first recorded the color codes associated with each resistor, along with its nominal value, and its minimum and maximum resistance according to tolerance. Then, we measured the resistance by connecting the probes of the Fluke DMM to the leads of the resistor, which was connected to a power source via breadboard. Then we recorded the measured value in the table and determined if the resistance was between the calculated minimum and maximum values. We repeated this process for a 10 k&Omega; resistor, a 150 &Omega; resistor, a 1500 k&Omega; resistor, and a 3300 &Omega; resistor. DO WE NEED TO TALK ABOUT HOW TO SET UP THE DMM?
@@ -15,7 +15,7 @@ The first objective of our lab was to measure the resistance of four resistors t
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG width=50%>
 </p>
 
-The second objective of our lab was to measure the capacitance of four capacitors (one being an electrolytic capacitor) using the Fluke DMM. We then needed to confirm that the capacitors were within their expected tolerance. Our group first used the Fluke DMM to measure capacitance by connecting the DMM probes to the anode and cathode of the capacitor. We recorded the expected value and measured value in a table in Google Docs. We found that reversing the polarity (reversing the probes of the Fluke DMM) did not affect the measurement of the electrolytic capacitor and that all capacitors were within tolerance.
+The second objective of our lab was to measure the capacitance of four capacitors (three ceramic and one electrolytic capacitor) using the Fluke DMM. We then needed to confirm that the capacitors were within their expected tolerance. Our group first used the Fluke DMM to measure capacitance by connecting the DMM probes to the anode and cathode of the capacitor. We recorded the expected value and measured value in a table in Google Docs. We found that reversing the polarity (reversing the probes of the Fluke DMM) did not affect the measurement of the electrolytic capacitor and that all capacitors were within tolerance.
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6607.JPG width=50%>
