@@ -27,7 +27,7 @@ Then, we explored and learned how to use a D.C. Power Supply. First, we practice
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
 </p>
 
-After learning how to use the D.C. Power Supply, we needed to confirm whether our instruments measured things the same????? We first connected a 10 kiloohm resistor to a Function Generator which was set to produce a sine wave with a frequency of 2kHz and maximum amplitude. We then used the oscilloscope to measure the 
+After learning how to use the D.C. Power Supply, we needed to confirm whether our instruments measured things the same????? We first connected a 10 kiloohm resistor to a Function Generator which was set to produce a sine wave with a frequency of 2kHz and maximum amplitude. We then used the oscilloscope to measure the amplitude and frequency in three diffe
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6609.JPG width=50%>
