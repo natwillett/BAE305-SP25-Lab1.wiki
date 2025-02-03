@@ -20,7 +20,7 @@ The first objective of our lab was to measure the resistance of four resistors t
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG width=50%>
 </p>
 
-The second objective of our lab was to measure the capacitance of four capacitors (three ceramic and one electrolytic capacitor) using the Fluke DMM. We then needed to confirm that the capacitors were within their expected tolerance. Our group first used the Fluke DMM to measure capacitance by connecting the DMM probes to the anode and cathode of the capacitor. We set the DMM to measure capacitance and connected to the V&Omega;Hz port and COM port. We recorded the expected value and measured value in a table in Google Docs. We discuss the way we determined if the capacitor was within tolerance in the testing procedures. We found that reversing the polarity (reversing the probes of the Fluke DMM) did not affect the measurement of the electrolytic capacitor and that all capacitors were within tolerance.
+The second objective of our lab was to measure the capacitance of four capacitors (three ceramic capacitors and one electrolytic capacitor) using the Fluke DMM. We then needed to confirm that the capacitors were within their expected tolerance. Our group first used the Fluke DMM to measure capacitance and recorded the expected value and measured value in a table in Google Docs. We discuss the way we measured capacitance and determined if the capacitor was within tolerance in the testing procedures. We found that reversing the polarity (reversing the probes of the Fluke DMM) did not affect the measurement of the electrolytic capacitor and that all capacitors were within tolerance.
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6607.JPG width=50%>
@@ -32,13 +32,12 @@ Then, we explored and learned how to use a D.C. Power Supply. First, we practice
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
 </p>
 
-After learning how to use the D.C. Power Supply, we needed to confirm the accuracy of different oscilloscope measuring methods. We first connected a 10 k&Omega; resistor to a Function Generator which was set to produce a sine wave with a frequency of 2kHz and maximum amplitude. We then used the oscilloscope to measure the amplitude and frequency in three different ways. First, we counted the squares on the screen of the oscilloscope. We did this by first establishing the scale. Each square on the horizontal axis represented 250 &mu;s and each square on the vertical axis represented 2 V. Then we counted the vertical squares to find amplitude and counted horizontal squares between the same spot in the wave to find frequency. We recorded these values in our Google Doc table. The next way we found frequency and amplitude/voltage is by utilizing the movable cursors on the oscilloscope. We used the knobs to move the vertical cursor to the top of the sine wave and recorded the value that it displayed to find the amplitude/voltage. Then, we moved two horizontal cursors to the same place, one period away in the wave and found the difference to get frequency. We recorded these values in the Google Doc Table. Finally, we used the measurement features to find amplitude and frequency. We hit the measurement button on the oscilloscope and told it to measure amplitude and frequency. We recorded these values in the Google Doc Table.
+After learning how to use the D.C. Power Supply, we needed to confirm the accuracy of different oscilloscope measuring methods. We first connected a 10 k&Omega; resistor to a Function Generator which was set to produce a sine wave with a frequency of 2kHz and maximum amplitude. We then used the oscilloscope to measure the amplitude and frequency in three different ways. We counted the squares on the screen of the oscilloscope, utilized the movable cursors on the oscilloscope, and used the measurement features. Finally, we compared the oscilloscope methods with the Fluke DMM. To find the amplitude using the DMM, we measured the voltage across the resistor. To measure frequency, we used the frequency setting on the DMM and recorded the value in Hz on our Google Doc.
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6609.JPG width=50%>
 </p>
 
-Finally, we found the amplitude and frequency by using the Fluke DMM. To find the amplitude, we measured the voltage across the resistor. To measure frequency, we used the frequency setting on the DMM and recorded the value in Hz on our Google Doc.
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -52,6 +51,11 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
 We set the DMM to measure resistance and connected to the V&Omega;Hz port and COM port. Next, we connected the probes of the Fluke DMM to the leads of the resistor, which was connected to a power source via breadboard. Then we recorded the measured value in the table and determined if the resistance was between the calculated minimum and maximum values. In the testing procedures we discuss the calculation methodology. We repeated this process for a 10 &Omega; resistor, a 150 &Omega; resistor, a 1500 k&Omega; resistor, and a 3300 &Omega; resistor.
+
+by connecting the DMM probes to the anode and cathode of the capacitor. We set the DMM to measure capacitance and connected to the V&Omega;Hz port and COM port. 
+
+After learning how to use the D.C. Power Supply, we needed to confirm the accuracy of different oscilloscope measuring methods. We first connected a 10 k&Omega; resistor to a Function Generator which was set to produce a sine wave with a frequency of 2kHz and maximum amplitude. We then used the oscilloscope to measure the amplitude and frequency in three different ways. First, we counted the squares on the screen of the oscilloscope. We did this by first establishing the scale. Each square on the horizontal axis represented 250 &mu;s and each square on the vertical axis represented 2 V. Then we counted the vertical squares to find amplitude and counted horizontal squares between the same spot in the wave to find frequency. We recorded these values in our Google Doc table. The next way we found frequency and amplitude/voltage is by utilizing the movable cursors on the oscilloscope. We used the knobs to move the vertical cursor to the top of the sine wave and recorded the value that it displayed to find the amplitude/voltage. Then, we moved two horizontal cursors to the same place, one period away in the wave and found the difference to get frequency. We recorded these values in the Google Doc Table. Finally, we used the measurement features to find amplitude and frequency. We hit the measurement button on the oscilloscope and told it to measure amplitude and frequency. We recorded these values in the Google Doc Table.
+
 
 # Test Results
 The results obtained for step 1 of this lab are shown in the table below.
