@@ -117,7 +117,4 @@ Did you make any design decisions that had an impact on the results? How did the
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
-The aim of this lab was to learn how to use instruments in our lab, as well as practices and methods that are the most accurate/reliable for our goals throughout the semester. We measured the resistance using the DMM and found that all resistors fell within tolerance. 
-
-
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+The aim of this lab was to learn how to use instruments in our lab, as well as practices and methods that are the most accurate/reliable for our goals throughout the semester. We measured the resistance using the DMM and found that all resistors fell within tolerance. We measured the capacitance using the DMM and found all capacitors fell within tolerance. We also found that inversing the polarity does impact the measurement of the electrolytic capacitor. We found that all measurements agreed with each other when the voltage was measured from all outputs. When measuring the amplitude and frequency from the function generator, we realized the most accurate way to measure both was with the DMM instead of the functions on the oscilloscope. This method gave the most accurate reading for both frequency and amplitude.
