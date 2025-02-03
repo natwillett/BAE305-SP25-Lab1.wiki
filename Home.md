@@ -117,7 +117,7 @@ Did you make any design decisions that had an impact on the results? How did the
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
+The aim of this lab was to learn how to use instruments in our lab, as well as practices and methods that are the most accurate/reliable for our goals throughout the semester. We measured the resistance using the DMM and found that all resistors fell within tolerance. 
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
+
 We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
