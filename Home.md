@@ -59,12 +59,12 @@ The results obtained for step 1 of this lab are shown in the table below.
 The results obtained for step 2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
-||Expected Value (&mu;F)|Measured Value (&mu;F)|
-|----------|----------|----------|
-|Capacitor 1|1.00|1.17|
-|Capacitor 2|0.001|0.0014|
-|Capacitor 3||0.00034|
-|Capacitor 4|100|97.7| 
+||Expected Value (&mu;F)|Expected Tolerance(%)|Measured Value (&mu;F)|
+|----------|----------|----------|----------|
+|Capacitor 1|1.00|20|1.17|
+|Capacitor 2|0.001|10|0.0014|
+|Capacitor 3|0.0003|5|0.00034|
+|Capacitor 4|100|20|97.7| 
 
 The results obtained for step 3 of this lab are shown in the table below.
 
@@ -87,7 +87,7 @@ The results for step 4 of this lab are shown in the table below.
 
 # Discussion
 
-For step 1 of this lab, We were able to measure all four of the resistors. We found out that all of the resistors were within tolerance, as shown in the 'Resistor Values' Table. ANSWER REST OF THIS QUESTION.
+For step 1 of this lab, We were able to measure all four of the resistors. We found out that all of the resistors were within tolerance, as shown in the 'Resistor Values' Table. When we connected the positive and common leads to measure the resistance of the cables, we found a resistance of 0.2 &Omega;. If we subtract that number from what we measured, all of our measured resistances would still fall within their tolerance.
 
 Following this portion of the lab, we were able to measure all four capacitors. We found that the digital multimeter did agree with the expected values, and all measured values were close enough within reason to the expected values. For the electrolytic capacitor we also found that polarity does affect the measurement. Electrolytic capacitors have a little cloth-like piece surrounded by an electrolyte in the middle, meaning they have polarized components. You have to have the correct polarity for it to function correctly. You want most of the charge to be in the outer foil rather than the inner one. If you inverse the polarity, it might work temporarily, but it will degrade much faster over time. Inversing the polarity could also make the capacitance appear lower than expected.
 
