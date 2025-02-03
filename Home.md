@@ -23,12 +23,11 @@ The second objective of our lab was to measure the capacitance of four capacitor
 
 Then, we explored and learned how to use a D.C. Power Supply. First, we practiced setting it to different voltages (1.5 V, 7 V, and 12 V) by changing the main output voltage to those values. We kept the main output current to a minimum value during this process. After setting the voltage, we measured the main output, the 3.3/5.0 V output, and 12 V output using the Fluke DMM. We found that the value we set was consistent with the main output _____________. DO WE PUT FINDINGS HERE? IDK
 
-After learning how to use the D.C. Power Supply, we needed to confirm whether our instruments measured things the same????? We first connected a 10 kiloohm resistor to a Function Generator. _________________________
-
-
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
 </p>
+
+After learning how to use the D.C. Power Supply, we needed to confirm whether our instruments measured things the same????? We first connected a 10 kiloohm resistor to a Function Generator. _________________________
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6609.JPG width=50%>
