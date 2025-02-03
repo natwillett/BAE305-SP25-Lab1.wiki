@@ -33,11 +33,13 @@ Then, we explored and learned how to use a D.C. Power Supply. First, we practice
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
 </p>
 
-After learning how to use the D.C. Power Supply, we needed to confirm the accuracy of different oscilloscope measuring methods. We first connected a 10 kiloohm resistor to a Function Generator which was set to produce a sine wave with a frequency of 2kHz and maximum amplitude. We then used the oscilloscope to measure the amplitude and frequency in three different ways. First, we counted the squares on the screen of the oscilloscope. We did this by first establishing the scale. Each square on the horizontal axis represented 250 &mu;s and each square on the vertical axis represented 2 V. Then we counted the vertical squares to find amplitude and counted horizontal squares between the same spot in the wave to find frequency. We recorded these values in our Google Doc table. The next way we found frequency and amplitude/voltage is by utilizing the movable cursors on the oscilloscope. We moved the vertical cursor to the top of the sine wave and recorded the value that it displayed to find the amplitude/voltage. Then, we moved two horizontal cursors to the same place in the wave and found the difference to get frequency. Finally, we used the measurement features to find amplitude and frequency. We hit the measurement button on the oscilloscope and told it to measure _____________
+After learning how to use the D.C. Power Supply, we needed to confirm the accuracy of different oscilloscope measuring methods. We first connected a 10 k&Omega; resistor to a Function Generator which was set to produce a sine wave with a frequency of 2kHz and maximum amplitude. We then used the oscilloscope to measure the amplitude and frequency in three different ways. First, we counted the squares on the screen of the oscilloscope. We did this by first establishing the scale. Each square on the horizontal axis represented 250 &mu;s and each square on the vertical axis represented 2 V. Then we counted the vertical squares to find amplitude and counted horizontal squares between the same spot in the wave to find frequency. We recorded these values in our Google Doc table. The next way we found frequency and amplitude/voltage is by utilizing the movable cursors on the oscilloscope. We used the knobs to move the vertical cursor to the top of the sine wave and recorded the value that it displayed to find the amplitude/voltage. Then, we moved two horizontal cursors to the same place, one period away in the wave and found the difference to get frequency. We recorded these values in the Google Doc Table. Finally, we used the measurement features to find amplitude and frequency. We hit the measurement button on the oscilloscope and told it to measure amplitude and frequency. We recorded these values in the Google Doc Table.
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6609.JPG width=50%>
 </p>
+
+Finally, we found the amplitude and frequency by using the DMM __________________. To find the amplitude, we measured the voltage _____. 
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -49,6 +51,8 @@ After learning how to use the D.C. Power Supply, we needed to confirm the accura
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
+
+
 
 # Test Results
 The results obtained for step 1 of this lab are shown in the table below.
