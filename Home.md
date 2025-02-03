@@ -3,7 +3,7 @@
 * By: Abbie Davidson and Natalie Willett
 
 # Summary
-The goal of this lab is to learn how to use certain instruments in our labs, as well as practices and methods that are the most accurate/reliable for our goals. We measured resistance and capacitance using a digital multimeter (DMM), voltage from all outputs of the D.C. Power Supply using the DMM, and frequency and amplitude using multiple functions on the oscilloscope, as well as the DMM. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. We found that all of our resistors and capacitors were in tolerance, all outputs of the Power Supply agreed with each other, and that the DMM is the most reliable measurement tool for peak amplitude and frequency.
+The goal of this lab is to learn how to use instruments in our lab, as well as practices and methods that are the most accurate/reliable for our goals throughout the semester. We measured resistance and capacitance using a digital multimeter (DMM), voltage from all outputs of the D.C. Power Supply using the DMM, and frequency and amplitude using multiple functions on the oscilloscope, as well as the DMM. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. We found that all of our resistors and capacitors were in tolerance, all outputs of the Power Supply agreed with each other, and that the DMM is the most reliable measurement tool for peak amplitude and frequency.
 
 # Materials
 4 different resistors (any value), 4 different capacitors (any value, at least one electrolytic)
