@@ -9,14 +9,9 @@ The goal of this lab is to learn how to use instruments in our lab, as well as p
 4 different resistors (any value), 4 different capacitors (any value, at least one electrolytic)
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
+The first objective of our lab was to measure the resistance of four resistors to confirm if they were within their tolerance values. We were given four resistors of different values and a digital multimeter (Fluke DMM). In a Google Docs table, we first recorded the color codes associated with each resistor, along with its nominal value, and its minimum and maximum resistance according to tolerance. Then, we measured the resistance by connecting the probes of te Fluke DMM to the leads of the resistor. Then we recorded the measured value in the table and determined if the resistance was between the calculated minimum and maximum values. We repeated this process for a 10k ohm resistor, a  DO WE NEED TO TALK ABOUT HOW TO SET UP THE DMM?
 
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+The second objective of our lab was to measure the capacitance of 
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG width=50%>
