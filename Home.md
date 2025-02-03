@@ -9,13 +9,12 @@ The goal of this lab is to learn how to use instruments in our lab, as well as p
 4 different resistors (any value), 4 different capacitors (three ceramic and one electrolytic)
 
 # Assembly Procedures
-The first objective of our lab was to measure the resistance of four resistors to confirm if they were within their tolerance values. We were given four resistors of different values (10 &Omega;, 150 &Omega;, 1500 k&Omega;, and 3300 k&Omega;) and a digital multimeter (Fluke DMM). In a Google Docs table, we first recorded the color codes associated with each resistor, along with its nominal value, and its minimum and maximum resistance according to tolerance. 
+The first objective of our lab was to measure the resistance of four resistors to confirm if they were within their tolerance values. We were given four resistors of different values (10 &Omega;, 150 &Omega;, 1500 k&Omega;, and 3300 k&Omega;) and a digital multimeter (Fluke DMM). In a Google Docs table, we first recorded the color codes associated with each resistor, along with its nominal value, and its minimum and maximum resistance according to tolerance. Then, we measured the resistance of each resistor using the Fluke DMM and compared it to calculated minimum and maximum values. In the testing procedures, we discuss measurement and calculation methodology.
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/Resistors.jpg width=50%>
 </p>
 
-Then, we measured the resistance of each resistor by using the Fluke DMM. We set the DMM to measure resistance and connected to the V&Omega;Hz port and COM port. Next, we connected the probes of the Fluke DMM to the leads of the resistor, which was connected to a power source via breadboard. Then we recorded the measured value in the table and determined if the resistance was between the calculated minimum and maximum values. In the testing procedures we discuss the calculation methodology. We repeated this process for a 10 &Omega; resistor, a 150 &Omega; resistor, a 1500 k&Omega; resistor, and a 3300 &Omega; resistor.
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG width=50%>
@@ -39,7 +38,7 @@ After learning how to use the D.C. Power Supply, we needed to confirm the accura
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6609.JPG width=50%>
 </p>
 
-Finally, we found the amplitude and frequency by using the DMM __________________. To find the amplitude, we measured the voltage _____. 
+Finally, we found the amplitude and frequency by using the Fluke DMM. To find the amplitude, we measured the voltage across the resistor. To measure frequency, we used the frequency setting on the DMM and recorded the value in Hz on our Google Doc.
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -52,7 +51,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
-
+We set the DMM to measure resistance and connected to the V&Omega;Hz port and COM port. Next, we connected the probes of the Fluke DMM to the leads of the resistor, which was connected to a power source via breadboard. Then we recorded the measured value in the table and determined if the resistance was between the calculated minimum and maximum values. In the testing procedures we discuss the calculation methodology. We repeated this process for a 10 &Omega; resistor, a 150 &Omega; resistor, a 1500 k&Omega; resistor, and a 3300 &Omega; resistor.
 
 # Test Results
 The results obtained for step 1 of this lab are shown in the table below.
