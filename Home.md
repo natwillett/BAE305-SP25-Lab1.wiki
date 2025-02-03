@@ -21,7 +21,7 @@ The second objective of our lab was to measure the capacitance of four capacitor
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6607.JPG width=50%>
 </p>
 
-Then, we explored and learned how to use a D.C. Power Supply. First, we practiced setting it to different voltages (1.5 V, 7 V, and 12 V) by changing the main output voltage to those values. We kept the main output current to a minimum value during this process. After setting the voltage, we measured the main output, the 3.3/5.0 V output, and 12 V output using the Fluke DMM. We found that the value we set was consistent with the main output _____________. DO WE PUT FINDINGS HERE? IDK
+Then, we explored and learned how to use a D.C. Power Supply. First, we practiced setting it to different voltages (1.5 V, 7 V, and 12 V) by changing the main output voltage to those values. We kept the main output current to a minimum value during this process. After setting the voltage, we measured the main output, the 3.3/5.0 V output, and 12 V output using the Fluke DMM. The picture below shows our initial mistake when measuring these voltages. We were connecting the nodes of the DMM directly to the output terminals of the D.C. Power Supply. Once we were informed of the risks associated with this methodology, we connected secondary clips (IS THIS THE RIGHT TERM IDK???) to the output terminals and touched them with the probes of the DMM to measure voltage. We found that the value we set was consistent with the main output _____________. DO WE PUT FINDINGS HERE? IDK
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6608.JPG width=50%>
