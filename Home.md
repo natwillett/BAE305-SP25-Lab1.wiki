@@ -47,9 +47,6 @@ After learning how to use the D.C. Power Supply, we needed to confirm the accura
 4. DC Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
 
 To measure resistance using the Fluke DMM, we turned the knob on the DMM to measure resistance and connected leads to the V&Omega;Hz port and COM port. Next, we connected the probes of the Fluke DMM to the leads of the resistor, which was connected to a power source via breadboard. Then we recorded the measured value in the table.
 
