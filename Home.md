@@ -56,7 +56,6 @@ To measure capacitance using the Fluke DMM, we first turned the knob of the DMM 
 
 To use the oscilloscope to find the amplitude (voltage) and frequency, you can use one of three methods. You can count squares on the monitor, use the cursors, or use the measurement features. To use the square counting method, you must first establish the scale. In this particular lab, each square on the horizontal axis represented 250 &mu;s and each square on the vertical axis represented 2 V. We then were able to count the vertical squares to find amplitude and counted horizontal squares between the same spot in the wave, one period away to find frequency. To find frequency and amplitude/voltage by utilizing the movable cursors on the oscilloscope, you must use the knobs on the oscilloscope to the position the cursor. We moved the vertical cursor to the top of the sine wave and recorded the value that it displayed to find the amplitude/voltage. Then, we moved two horizontal cursors to the same place, one period away in the wave and found the difference to get frequency. The last way to find amplitude and frequency is to use the measurement features. We hit the measurement button on the oscilloscope and told it to measure amplitude and frequency by adjusting the parameters on the right hand side of the screen.
 
-
 # Test Results
 The results obtained for step 1 of this lab are shown in the table below.
 
@@ -109,9 +108,6 @@ For the fourth and last part of this lab, we were able to measure the amplitude 
 
 One main decision we made that had an initial impact on the results was how we were measuring the capacitors. we had our capacitors lined up on the breadboard for convenience when measuring, without realizing that doing so impacts how the capacitor will measure. Breadboards have metal strips underneath to connect the rows and columns, so when we had them on the board together, we unknowingly placed them in parallel. This made our initial measurements unreliable. For example, our first measurement for capacitor 2 was measuring as 1.10 &mu;F, but when we measured it again when it was the only element attached to the breadboard, it measured to be 1.4 nF. Another example is with capacitor 3, which initially incorrectly measured at 99 &mu;F. It was later measured to actually be 0.34 nF. 
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
 The aim of this lab was to learn how to use instruments in our lab, as well as practices and methods that are the most accurate/reliable for our goals throughout the semester. We measured the resistance using the DMM and found that all resistors fell within tolerance. We measured the capacitance using the DMM and found all capacitors fell within tolerance. We also found that inversing the polarity does impact the measurement of the electrolytic capacitor. We found that all measurements agreed with each other when the voltage was measured from all outputs. When measuring the amplitude and frequency from the function generator, we realized the most accurate way to measure both was with the DMM instead of the functions on the oscilloscope. This method gave the most accurate reading for both frequency and amplitude.
