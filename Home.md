@@ -21,7 +21,7 @@ The first objective of our lab was to measure the resistance of four resistors t
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6606.JPG width=50%>
 </p>
 
-The second objective of our lab was to measure the capacitance of four capacitors (three ceramic capacitors and one electrolytic capacitor) using the Fluke DMM. We then needed to confirm that the capacitors were within their expected tolerance. Our group first used the Fluke DMM to measure capacitance and recorded the expected value and measured value in a table in Google Docs. We discuss the way we measured capacitance and determined if the capacitor was within tolerance in the testing procedures. We found that reversing the polarity (reversing the probes of the Fluke DMM) did not affect the measurement of the electrolytic capacitor and that all capacitors were within tolerance.
+The second objective of our lab was to measure the capacitance of four capacitors (three ceramic capacitors and one electrolytic capacitor) using the Fluke DMM. We then needed to confirm that the capacitors were within their expected tolerance. Our group first used the Fluke DMM to measure capacitance and recorded the expected value and measured value in a table in Google Docs. We discuss the way we measured capacitance and determined if the capacitor was within tolerance in the testing procedures. We found that reversing the polarity (reversing the probes of the Fluke DMM) affected the measurement of the electrolytic capacitor and that all capacitors were within tolerance.
 
 <p align="center">
   <img src=https://github.com/natwillett/BAE305-SP25-Lab1/blob/main/IMG_6607.JPG width=50%>
